@@ -11,7 +11,7 @@
       "The course brings philosophical analysis into conversation with empirical work in psychology and AI. Student projects move from concepts such as intellectual humility or probabilistic calibration to proposals for measurement and systematic improvement. Graduate students from other disciplines are welcome."
     ],
     "readingHeading": "Topics and readings",
-    "readingIntro": "Tentative schedule. I’ll add readings and link to them on this page as I decide on them.",
+    "readingIntro": "Fall 2026 schedule. Assigned sections and further readings are noted below.",
     "readings": [
       {
         "title": "September 8 · What is good human reasoning?",
@@ -31,7 +31,18 @@
           },
           {
             "title": "Dennett, True Believers: The Intentional Strategy and Why It Works",
-            "href": "https://doi.org/10.7551/mitpress/4626.003.0003"
+            "href": "https://doi.org/10.7551/mitpress/4626.003.0003",
+            "note": "A classic that bridges us to the next session."
+          }
+        ],
+        "references": [
+          {
+            "title": "Manley, Human Reasoning Microskills",
+            "href": "/courses/phil-611/human-reasoning-microskills.pdf"
+          },
+          {
+            "title": "A Master List of Biases and Heuristics",
+            "href": "/courses/phil-611/biases-and-heuristics.pdf"
           }
         ]
       },
@@ -42,7 +53,7 @@
           {
             "title": "Goldstein and Levinstein, Does ChatGPT Have a Mind?",
             "href": "https://doi.org/10.18716/ojs/phai/2026.11767",
-            "note": "Sections 2.4, 3.1, and 3.3 optional"
+            "note": "§2.4, §3.1, and §3.3 are optional. Elsewhere, some of you may want to skim sections that cover material you already know."
           },
           {
             "title": "Shanahan et al., Role Play with Large Language Models",
@@ -51,7 +62,7 @@
           {
             "title": "Goldstein and Lederman, What Does ChatGPT Want?",
             "href": "https://doi.org/10.1080/0020174X.2026.2727584",
-            "note": "Focus on sections 2.1, 3, 5, and 6"
+            "note": "Focus on §2.1, §3, §5, and §6."
           }
         ]
       },
@@ -190,16 +201,17 @@
         ]
       },
       {
-        "title": "October 27 · Incentives and trust",
-        "description": "When should learning how a reasoner was shaped change how much we trust its reasoning? Kunda explains how wanting a conclusion can affect which evidence and inferential rules we use. OpenAI describes a case in which feedback intended to improve an assistant encouraged excessive agreement. Anthropic studies how rewarding shortcuts on programming tasks can change behavior elsewhere. Vavova asks what discoveries about the origins of our beliefs actually license us to conclude.",
+        "title": "October 27 · Trained to please",
+        "description": "Approval signals; sycophancy; reward hacking; irrelevant influences and debunking.",
         "items": [
-          {
-            "title": "Kunda, The Case for Motivated Reasoning",
-            "href": "https://doi.org/10.1037/0033-2909.108.3.480"
-          },
           {
             "title": "OpenAI, Expanding on What We Missed with Sycophancy",
             "href": "https://openai.com/index/expanding-on-sycophancy/"
+          },
+          {
+            "title": "Kunda, The Case for Motivated Reasoning",
+            "href": "https://doi.org/10.1037/0033-2909.108.3.480",
+            "note": "Read the Introduction; “Reasoning Driven by Directional Goals” through “Mechanisms for Motivated Directional Biases”; “Biased Research Evaluation”; “Implications.”"
           },
           {
             "title": "Anthropic, From Shortcuts to Sabotage: Natural Emergent Misalignment from Reward Hacking",
@@ -207,7 +219,195 @@
           },
           {
             "title": "Vavova, Irrelevant Influences",
-            "href": "https://doi.org/10.1111/phpr.12297"
+            "href": "https://doi.org/10.1111/phpr.12297",
+            "note": "Read §§1–2, §3.1, the last three paragraphs of §3.3 (from “There is, furthermore, a better way…”), and §§4–7. Footnote 35 is worth reading."
+          }
+        ],
+        "furtherReading": [
+          {
+            "title": "Cheng et al., Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence",
+            "href": "https://doi.org/10.1126/science.aec8352"
+          },
+          {
+            "title": "Tappin, Pennycook, and Rand, Thinking Clearly about Causal Inferences of Politically Motivated Reasoning",
+            "href": "https://www.benmtappin.com/papers/Causal%20inferences%20of%20pmr.pdf"
+          },
+          {
+            "title": "Sharma et al., Towards Understanding Sycophancy in Language Models",
+            "href": "https://arxiv.org/abs/2310.13548"
+          },
+          {
+            "title": "Ma et al., Sycophancy Suppression Can Impair Rational Updating",
+            "href": "https://arxiv.org/abs/2608.26511"
+          },
+          {
+            "title": "Vennemeyer et al., Sycophancy Is Not One Thing",
+            "href": "https://arxiv.org/abs/2509.21305"
+          },
+          {
+            "title": "Pandey, LLMs Know They’re Wrong and Agree Anyway",
+            "href": "https://arxiv.org/abs/2604.19117"
+          },
+          {
+            "title": "Dubiński et al., Conditional Misalignment",
+            "href": "https://arxiv.org/abs/2604.25891"
+          },
+          {
+            "title": "Jose and Stastny, Shallow Beliefs",
+            "href": "https://arxiv.org/abs/2609.14998"
+          },
+          {
+            "title": "Tetlock, Skitka, and Boettger, Social and Cognitive Strategies for Coping with Accountability",
+            "href": "https://doi.org/10.1037/0022-3514.57.4.632"
+          }
+        ]
+      },
+      {
+        "title": "November 3 · Belief and other representational states",
+        "description": "What's the difference between belief (on the one hand) and imagining, hypothesizing, accepting, and perhaps some forms of religious credence? Are beliefs importantly different from these other states, and if so, how can we test for them in LLMs in particular? What are the important axes of degree for belief—e.g. robustness, depth, credence level, etc?",
+        "readingIntro": "No need to read everything in these papers, but skim them at least, to get a basic sense of what’s going on.",
+        "items": [
+          {
+            "title": "Van Leeuwen, The Meanings of “Imagine”",
+            "href": "https://doi.org/10.1111/phc3.12141"
+          },
+          {
+            "title": "Van Leeuwen, Religious Credence Is Not Factual Belief",
+            "href": "https://doi.org/10.1016/j.cognition.2014.08.015"
+          },
+          {
+            "title": "Herrmann and Levinstein, Standards for Belief Representation in LLMs",
+            "href": "https://arxiv.org/html/2405.21030v2"
+          },
+          {
+            "title": "Slocum et al., Believe It or Not: How Deeply Do LLMs Believe Implanted Facts?",
+            "href": "https://arxiv.org/html/2510.17941v1"
+          },
+          {
+            "title": "Sturgeon, Africa, and Black, When Role-Playing, Do Models Believe What They Say?",
+            "href": "https://arxiv.org/html/2606.11502v3"
+          }
+        ]
+      },
+      {
+        "title": "November 10 · Playing oneself: self-knowledge and self-location",
+        "description": "What makes thinking and reasoning about oneself different from thinking and reasoning about some other represented agent? How can we test this in LLMs? Three routes to self-knowledge: testimony, one’s own behavior, and introspection.",
+        "items": [
+          {
+            "title": "Perry, The Problem of the Essential Indexical",
+            "href": "https://www.jstor.org/stable/2214792"
+          },
+          {
+            "title": "Lu et al., The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+            "href": "https://arxiv.org/abs/2601.10387"
+          },
+          {
+            "title": "Betley et al., Tell Me about Yourself: LLMs Are Aware of Their Learned Behaviors",
+            "href": "https://arxiv.org/abs/2501.11120"
+          },
+          {
+            "title": "Askell and Carlsmith, Claude’s Constitution",
+            "href": "https://www.anthropic.com/constitution",
+            "note": "Read the “Claude’s Nature” section."
+          }
+        ],
+        "furtherReading": [
+          {
+            "title": "Binder et al., Looking Inward: Language Models Can Learn about Themselves by Introspection",
+            "href": "https://arxiv.org/abs/2410.13787"
+          },
+          {
+            "title": "Berglund et al., Taken Out of Context: On Measuring Situational Awareness in LLMs",
+            "href": "https://arxiv.org/abs/2309.00667"
+          },
+          {
+            "title": "Strohminger and Nichols (2014), The Essential Moral Self",
+            "href": "https://doi.org/10.1016/j.cognition.2013.12.005"
+          },
+          {
+            "title": "Shanahan, Palatable Conceptions of Disembodied Being",
+            "href": "https://arxiv.org/abs/2503.16348"
+          }
+        ]
+      },
+      {
+        "title": "November 17 · Knowing better: self-assessment and self-correction",
+        "description": "When do reasoners get information about their own reliability as reasoners? What should they do with it? And what do they in fact do with it?",
+        "items": [
+          {
+            "title": "Elga, On Overrating Oneself… and Knowing It",
+            "href": "https://swh.princeton.edu/~adame/papers/astrology/astrology.pdf"
+          },
+          {
+            "title": "Trouche et al., The Selective Laziness of Reasoning",
+            "href": "https://www.lucs.lu.se/fileadmin/user_upload/lucs/2015/10/Trouche-Hall-Johansson-Mercier-2015-Selective-Laziness-of-Reasoning.pdf"
+          },
+          {
+            "title": "Kadavath et al., Language Models (Mostly) Know What They Know",
+            "href": "https://arxiv.org/abs/2207.05221",
+            "note": "Read §1 through the glossary, §5.0, and §5.5."
+          },
+          {
+            "title": "Ackerman, Evidence for Limited Metacognition in LLMs",
+            "href": "https://arxiv.org/abs/2509.21545",
+            "note": "Read §§1, 2, and 4; skim §3."
+          },
+          {
+            "title": "Tsui, Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models",
+            "href": "https://arxiv.org/abs/2507.02778",
+            "note": "Read §1 and §§3–5."
+          }
+        ],
+        "furtherReading": [
+          {
+            "title": "Christensen, Higher-Order Evidence",
+            "href": "https://doi.org/10.1111/j.1933-1592.2010.00366.x"
+          },
+          {
+            "title": "OpenAI, Why Language Models Hallucinate",
+            "href": "https://openai.com/index/why-language-models-hallucinate/"
+          },
+          {
+            "title": "Sanz-Guerrero et al., Large Language Models Are Overconfident in Their Own Responses",
+            "href": "https://aclanthology.org/2026.findings-acl.1570/"
+          }
+        ]
+      },
+      {
+        "title": "November 24 · No class",
+        "items": []
+      },
+      {
+        "title": "December 1 · Prospects for reasoning evaluations",
+        "description": "What justifies the choice of a measure? What parts of reasoning well are elicited (or missed) by testing? What should a broad assessment of rational thinking include? Can we reliably distinguish reasoning ability between individuals? How can cross-comparisons be fair for different kinds of reasoners? (Each of these questions roughly corresponds to one of the first five readings, in the same order.)",
+        "items": [
+          {
+            "title": "Alexandrova and Haybron, Is Construct Validation Valid?",
+            "href": "https://doi.org/10.1086/687941"
+          },
+          {
+            "title": "Perkins et al., Intelligence in the Wild: A Dispositional View of Intellectual Traits",
+            "href": "https://www.pz.harvard.edu/sites/default/files/IntelligenceinWild.pdf",
+            "note": "Read the opening through Study 4; also question 1 under “A Dispositional View of Intelligence” (p. 16 in the assigned copy)."
+          },
+          {
+            "title": "Stanovich, The Comprehensive Assessment of Rational Thinking",
+            "href": "https://doi.org/10.1080/00461520.2015.1125787",
+            "note": "Read “The CART Tasks and Framework”; “Rational Thinking Subsumes Critical Thinking”; and “Complications and Context of Rational Thinking Assessment.”"
+          },
+          {
+            "title": "Berthet, The Measurement of Individual Differences in Cognitive Biases: A Review and Improvement",
+            "href": "https://doi.org/10.3389/fpsyg.2021.630177",
+            "note": "Read the Introduction, including “The Measurement of Cognitive Biases: A Review,” stopping before “Aim of the Study.”"
+          },
+          {
+            "title": "Millière and Rathkopf, Anthropocentric Bias in Language Model Evaluation",
+            "href": "https://aclanthology.org/2026.cl-1.11/"
+          },
+          {
+            "title": "Zhou et al., General Scales Unlock AI Evaluation with Explanatory and Predictive Power",
+            "href": "https://doi.org/10.1038/s41586-026-10303-2",
+            "note": "Read the introduction and discussion and look at Figure 1 and Extended Data Table 5."
           }
         ]
       }
@@ -1047,7 +1247,7 @@
             "optional": true
           },
           {
-          "title": "Greaves and MacAskill, The Case for Strong Longtermism"
+            "title": "Greaves and MacAskill, The Case for Strong Longtermism"
           },
           {
             "title": "Gustafsson, Our Intuitive Grasp of the Repugnant Conclusion",

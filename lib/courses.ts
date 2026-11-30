@@ -7,7 +7,14 @@ export type ReadingItem = {
   optional?: boolean;
   parts?: ReadingItem[];
 };
-export type ReadingSection = { title: string; description?: string; items: ReadingItem[]; furtherReading?: ReadingItem[] };
+export type ReadingSection = {
+  title: string;
+  description?: string;
+  readingIntro?: string;
+  items: ReadingItem[];
+  furtherReading?: ReadingItem[];
+  references?: ReadingItem[];
+};
 export type Course = {
   slug: string;
   code: string;
